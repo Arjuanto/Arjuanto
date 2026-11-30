@@ -9,6 +9,8 @@
 <p align="center">
   <a href="https://arjuanto.vercel.app"><img src="https://img.shields.io/badge/Portfolio-arjuanto.vercel.app-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:arjuantoo@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/arjuanto"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/arjuantoo"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <img src="https://komarev.com/ghpvc/?username=Arjuanto&style=for-the-badge&color=7aa2f7&label=Profile+Views" alt="Profile views" />
 </p>
 
