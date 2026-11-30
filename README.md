@@ -49,6 +49,15 @@
   <img src="https://streak-stats.demolab.com?user=Arjuanto&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
+## 🏆 GitHub Trophy
+
+<!-- shortcut: server resmi github-profile-trophy.vercel.app mati (402), ini mirror komunitas; ganti kalau mirror ini ikut mati -->
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy-unserori.vercel.app/?username=Arjuanto&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15&title=-Stars" alt="GitHub trophies" />
+  </a>
+</p>
+
 ## 🐍 Contribution Snake
 
 <p align="center">
