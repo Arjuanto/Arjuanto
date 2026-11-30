@@ -41,11 +41,6 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Arjuanto&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arjuanto&layout=compact&langs_count=6&hide=c%2B%2B,cmake,swift,c&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Arjuanto&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
