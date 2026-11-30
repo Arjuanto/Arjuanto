@@ -49,6 +49,11 @@
   <img src="https://streak-stats.demolab.com?user=Arjuanto&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
+<!-- shortcut: server resmi github-readme-activity-graph.vercel.app mati (402), ini mirror komunitas; ganti kalau mirror ini ikut mati -->
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.guany.me/graph?username=Arjuanto&theme=tokyo-night&hide_border=true&area=true&custom_title=Grafik%20Kontribusi%20Arjuanto" alt="Activity graph" />
+</p>
+
 ## 🏆 GitHub Trophy
 
 <!-- shortcut: server resmi github-profile-trophy.vercel.app mati (402), ini mirror komunitas; ganti kalau mirror ini ikut mati -->
