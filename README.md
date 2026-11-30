@@ -49,4 +49,14 @@
   <img src="https://streak-stats.demolab.com?user=Arjuanto&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/github-snake.svg" />
+    <img alt="Animasi snake memakan grafik kontribusi" src="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/github-snake.svg" />
+  </picture>
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" alt="Footer" />
