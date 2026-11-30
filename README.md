@@ -45,10 +45,6 @@
 </p>
 
 <!-- shortcut: server resmi github-readme-activity-graph.vercel.app mati (402), ini mirror komunitas; ganti kalau mirror ini ikut mati -->
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.guany.me/graph?username=Arjuanto&theme=tokyo-night&hide_border=true&area=true&custom_title=Grafik%20Kontribusi%20Arjuanto" alt="Activity graph" />
-</p>
-
 ## 📈 Profile Summary
 
 <p align="center">
@@ -82,15 +78,6 @@
   </picture>
 </p>
 
-## 🧊 3D Contribution
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/profile-green-animate.svg" />
-    <img alt="Grafik kontribusi 3D" src="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/profile-green-animate.svg" />
-  </picture>
-</p>
 
 ## 🎧 Lagi Dengerin
 
