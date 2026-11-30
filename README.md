@@ -73,4 +73,14 @@
   </picture>
 </p>
 
+## 🧊 3D Contribution
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/profile-green-animate.svg" />
+    <img alt="Grafik kontribusi 3D" src="https://raw.githubusercontent.com/Arjuanto/Arjuanto/output/profile-green-animate.svg" />
+  </picture>
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" alt="Footer" />
