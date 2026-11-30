@@ -54,6 +54,20 @@
   <img width="100%" src="https://github-readme-activity-graph.guany.me/graph?username=Arjuanto&theme=tokyo-night&hide_border=true&area=true&custom_title=Grafik%20Kontribusi%20Arjuanto" alt="Activity graph" />
 </p>
 
+## 📈 Profile Summary
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arjuanto&theme=tokyonight" alt="Profile details" />
+</p>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Arjuanto&theme=tokyonight" alt="Top languages by repo" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Arjuanto&theme=tokyonight" alt="Top languages by commit" />
+</p>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Arjuanto&theme=tokyonight" alt="Summary stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Arjuanto&theme=tokyonight&utcOffset=7" alt="Productive time (WIB)" />
+</p>
+
 ## 🏆 GitHub Trophy
 
 <!-- shortcut: server resmi github-profile-trophy.vercel.app mati (402), ini mirror komunitas; ganti kalau mirror ini ikut mati -->
