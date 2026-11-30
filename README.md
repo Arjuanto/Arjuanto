@@ -83,6 +83,14 @@
   </picture>
 </p>
 
+## 🎧 Lagi Dengerin
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=zz2x0qsd2rn6fvyim538qxelk&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=zz2x0qsd2rn6fvyim538qxelk&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=b14e4e&bar_color_cover=true" alt="Spotify now playing" />
+  </a>
+</p>
+
 ## 💬 Random Dev Quote
 
 <p align="center">
